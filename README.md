@@ -16,7 +16,15 @@ Source: `inkdot` repo.
 
 Requirements: a Mac with Apple silicon (arm64 build), macOS 13 or later.
 
-- `Inkdot.app.zip` — the app (Release build). Unzip and move to Applications.
+- `Inkdot.app.zip` — the app (Release build).
+
+### Install Inkdot
+1. Download `Inkdot.app.zip` and double-click it to extract `Inkdot.app`.
+2. Drag `Inkdot.app` into your **Applications** folder (`/Applications`).
+3. Open it from Applications or Launchpad. First launch: right-click > Open (see the note below).
+
+From Terminal: `ditto -x -k Inkdot.app.zip /Applications`
+
 - `plugins/` — zipped plugins:
   - `MarkdownViewer.nppplugin.zip` — live Markdown preview, HTML export
   - `EncodeDecode.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13, etc.

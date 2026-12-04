@@ -2,10 +2,19 @@
 Application downloads.
 
 ## Inkdot
-A native macOS source-code editor (Swift/AppKit, Scintilla 5.6.9, Lexilla 5.5.5).
+**Inkdot is a native text editor for Mac** — a fast, lightweight source-code and plain-text editor
+in the spirit of Notepad++, built for macOS (Swift/AppKit, Scintilla 5.6.9, Lexilla 5.5.5).
+It is not a port or wrapper: it runs natively on macOS, with no Wine or Electron.
+
+Good for: editing code and config files, quick notes, log viewing, comparing two files,
+and bulk find/replace across folders.
+
 Tabs, syntax highlighting, light/dark themes, find/replace (incl. in files), multi-cursor,
 folding, session restore, side-by-side compare, macros, and native plugins.
+Syntax highlighting for 17 languages, encoding/BOM preservation, and a plugin API for extending it.
 Source: `inkdot` repo.
+
+Requirements: a Mac with Apple silicon (arm64 build), macOS 13 or later.
 
 - `Inkdot.app.zip` — the app (Release build). Unzip and move to Applications.
 - `plugins/` — zipped plugins:

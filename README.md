@@ -26,6 +26,8 @@ Requirements: a Mac with Apple silicon (arm64 build), macOS 13 or later.
 From Terminal: `ditto -x -k Inkdot.app.zip /Applications`
 
 - `inkdot-linux-x86_64.tar.gz` — Inkdot for Linux (GTK3 build, separate from the Mac app): `tar xzf inkdot-linux-x86_64.tar.gz && ./inkdot/inkdot`. Needs `libgtk-3-0`. Basic editor: tabs, syntax colours, find, go to line.
+- `inkdot-1.0.0-1.x86_64.rpm` — Linux package for Fedora / RHEL / openSUSE: `sudo dnf install ./inkdot-1.0.0-1.x86_64.rpm`, then run `inkdot`.
+- `inkdot_1.0.0_amd64.deb` — Linux package for Ubuntu / Debian: `sudo apt install ./inkdot_1.0.0_amd64.deb`, then run `inkdot`.
 - `plugins/` — zipped plugins (Mac only):
   - `MarkdownViewer.nppplugin.zip` — live Markdown preview, HTML export
   - `EncodeDecode.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13, etc.

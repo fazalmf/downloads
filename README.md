@@ -61,7 +61,7 @@ The four plugins below are already included in the `.deb`, `.rpm` and `.tar.gz` 
 update or reinstall one plugin.
 - `MarkdownViewer_linux_1.1.0_x86_64.tar.gz` — Markdown preview (opens an HTML preview in your browser)
 - `EncodeDecode_linux_1.1.0_x86_64.tar.gz` — Base64, URL, HTML entities, hex, ROT13
-- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — compare two files (file 1 and file 2), a document with a file, the clipboard, or the saved copy
+- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — side-by-side compare of two open tabs, two files, a document with a file or the clipboard (same as the Mac plugin), or the saved copy
 - `SamplePlugin_linux_1.1.0_x86_64.tar.gz` — example plugin
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/fazalpad/plugins/` (Plugins > Open Plugins Folder), then restart Fazalpad.

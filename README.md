@@ -37,6 +37,12 @@ line tools (sort, numeric sort, line numbers, wrap text), Hex View, a full Windo
 
 **Install:** double-click [`Fazalpad_mac_1.2.1.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/Fazalpad_mac_1.2.1.zip), drag `Fazalpad.app` into **Applications**, open it.
 Terminal: `ditto -x -k Fazalpad_mac_1.2.1.zip /Applications`.
+
+**If macOS says "Fazalpad is damaged" or "can't be opened":** the app is not notarized by Apple (it is signed ad-hoc, with no paid developer account). Remove the download flag once and it opens normally:
+
+    xattr -dr com.apple.quarantine /Applications/Fazalpad.app
+
+Or open **System Settings > Privacy & Security**, scroll down and click **Open Anyway** next to Fazalpad. Downloading with `curl` or from the Releases page in a browser works the same way.
 Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple.quarantine /Applications/Fazalpad.app`).
 
 ### Mac plugins — folder `plugins/mac/`

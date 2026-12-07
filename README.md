@@ -1,7 +1,7 @@
 # Inkdot downloads
 
 **Inkdot is a fast, lightweight text and source-code editor for Mac and Linux**.
-Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: GPL v3
+Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`)
 
 | Platform | File | Install |
 |---|---|---|
@@ -54,5 +54,5 @@ Write your own: see `linux/inkdot_plugin.h` and `linux/plugins/` in the source r
 
 ## About the author
 Inkdot and its bundled plugins are designed and written by Fazal Feroze.
-Some icons are third-party GPL v3 artwork (see `LICENSE` in the source repo).
+Inkdot is MIT licensed (`LICENSE.md`). Some toolbar icons are third-party GPL v3 artwork and Scintilla/Lexilla keep their own licenses; details in `LICENSE.md`.
 Scintilla and Lexilla are vendored, unmodified, from their upstream projects (see their own licenses).

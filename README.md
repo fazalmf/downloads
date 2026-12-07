@@ -18,12 +18,14 @@ The full source (Mac app in Swift/AppKit, Linux app in C++/GTK, plugins and buil
 
 ## Downloads
 
+Click a file name to download it directly (all files are also on the [Releases page](https://github.com/fazalmf/downloads/releases/latest)).
+
 | Platform | File | Install |
 |---|---|---|
-| **macOS** (Apple silicon, macOS 13+) | `Fazalpad_mac_1.2.1.zip` | Unzip, drag `Fazalpad.app` to Applications |
-| **Linux** — Ubuntu / Debian | `fazalpad_1.2.1_amd64.deb` | `sudo apt install ./fazalpad_1.2.1_amd64.deb` |
-| **Linux** — Fedora / RHEL / openSUSE | `fazalpad-1.2.1-1.x86_64.rpm` | `sudo dnf install ./fazalpad-1.2.1-1.x86_64.rpm` |
-| **Linux** — any distro (x86_64) | `fazalpad_linux_1.2.1_x86_64.tar.gz` | `tar xzf fazalpad_linux_1.2.1_x86_64.tar.gz && ./fazalpad/fazalpad` (needs GTK3) |
+| **macOS** (Apple silicon, macOS 13+) | [`Fazalpad_mac_1.2.1.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/Fazalpad_mac_1.2.1.zip) | Unzip, drag `Fazalpad.app` to Applications |
+| **Linux** — Ubuntu / Debian | [`fazalpad_1.2.1_amd64.deb`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/fazalpad_1.2.1_amd64.deb) | `sudo apt install ./fazalpad_1.2.1_amd64.deb` |
+| **Linux** — Fedora / RHEL / openSUSE | [`fazalpad-1.2.1-1.x86_64.rpm`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/fazalpad-1.2.1-1.x86_64.rpm) | `sudo dnf install ./fazalpad-1.2.1-1.x86_64.rpm` |
+| **Linux** — any distro (x86_64) | [`fazalpad_linux_1.2.1_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/fazalpad_linux_1.2.1_x86_64.tar.gz) | `tar xzf fazalpad_linux_1.2.1_x86_64.tar.gz && ./fazalpad/fazalpad` (needs GTK3) |
 
 Mac and Linux are separate builds; Mac files carry `_mac` and Linux files `linux` (or the package type) with the version number. After a Linux package install, run `fazalpad` or pick Fazalpad from the applications menu.
 
@@ -33,15 +35,15 @@ Tabs, syntax highlighting for 17 languages, light/dark themes, find/replace (inc
 folding, session restore, Document Map, side-by-side Compare, macros, Run in Console (right-click on selected lines),
 line tools (sort, numeric sort, line numbers, wrap text), Hex View, a full Window menu, and native plugins.
 
-**Install:** double-click `Fazalpad_mac_1.2.1.zip`, drag `Fazalpad.app` into **Applications**, open it.
+**Install:** double-click [`Fazalpad_mac_1.2.1.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/Fazalpad_mac_1.2.1.zip), drag `Fazalpad.app` into **Applications**, open it.
 Terminal: `ditto -x -k Fazalpad_mac_1.2.1.zip /Applications`.
 Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple.quarantine /Applications/Fazalpad.app`).
 
 ### Mac plugins — folder `plugins/mac/`
-- `MarkdownViewer_mac_1.1.0.nppplugin.zip` — live Markdown preview, HTML export
-- `EncodeDecode_mac_1.1.0.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13
-- `ComparePlugin_mac_1.1.0.nppplugin.zip` — diff of files, document vs file/clipboard
-- `SamplePlugin_mac_1.1.0.nppplugin.zip` — example plugin
+- [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/MarkdownViewer_mac_1.1.0.nppplugin.zip) — live Markdown preview, HTML export
+- [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/EncodeDecode_mac_1.1.0.nppplugin.zip) — Base64, URL, HTML entities, hex, Unicode, ROT13
+- [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_mac_1.1.0.nppplugin.zip) — diff of files, document vs file/clipboard
+- [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/SamplePlugin_mac_1.1.0.nppplugin.zip) — example plugin
 
 Unzip into `~/Library/Application Support/Fazalpad/Plugins/` (Plugins > Open Plugins Folder) and restart Fazalpad.
 Mac plugins only work in the Mac app.
@@ -59,10 +61,10 @@ Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
 Linux plugins are separate from the Mac ones: they are `.so` libraries written against `fazalpad_plugin.h`.
 The four plugins below are already included in the `.deb`, `.rpm` and `.tar.gz` (Plugins menu), so you only need these files to
 update or reinstall one plugin.
-- `MarkdownViewer_linux_1.1.0_x86_64.tar.gz` — Markdown preview (opens an HTML preview in your browser)
-- `EncodeDecode_linux_1.1.0_x86_64.tar.gz` — Base64, URL, HTML entities, hex, ROT13
-- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — side-by-side compare of two open tabs, two files, a document with a file or the clipboard (same as the Mac plugin), or the saved copy
-- `SamplePlugin_linux_1.1.0_x86_64.tar.gz` — example plugin
+- [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) — Markdown preview (opens an HTML preview in your browser)
+- [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/EncodeDecode_linux_1.1.0_x86_64.tar.gz) — Base64, URL, HTML entities, hex, ROT13
+- [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_linux_1.1.0_x86_64.tar.gz) — side-by-side compare of two open tabs, two files, a document with a file or the clipboard (same as the Mac plugin), or the saved copy
+- [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/SamplePlugin_linux_1.1.0_x86_64.tar.gz) — example plugin
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/fazalpad/plugins/` (Plugins > Open Plugins Folder), then restart Fazalpad.
 Write your own: see `linux/fazalpad_plugin.h` and `linux/plugins/` in the source repo.

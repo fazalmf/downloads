@@ -22,14 +22,14 @@ line tools (sort, numeric sort, line numbers, wrap text), Hex View, a full Windo
 Terminal: `ditto -x -k Inkdot_mac_1.1.0.zip /Applications`.
 Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple.quarantine /Applications/Inkdot.app`).
 
-### Mac plugins (`plugins/`)
+### Mac plugins — folder `plugins/mac/`
 - `MarkdownViewer_mac_1.1.0.nppplugin.zip` — live Markdown preview, HTML export
 - `EncodeDecode_mac_1.1.0.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13
 - `ComparePlugin_mac_1.1.0.nppplugin.zip` — diff of files, document vs file/clipboard
 - `SamplePlugin_mac_1.1.0.nppplugin.zip` — example plugin
 
 Unzip into `~/Library/Application Support/Inkdot/Plugins/` (Plugins > Open Plugins Folder) and restart Inkdot.
-Plugins are Mac-only; Windows DLL plugins are not compatible.
+Mac plugins only work in the Mac app.
 
 ## Inkdot for Linux
 A native GTK3 build using the same Scintilla/Lexilla engines, with the same main features as the Mac app:
@@ -38,7 +38,19 @@ find in files, bookmarks, code folding, Document Map, Folder as Workspace panel,
 line numbers, wrap text, trim, case conversion, comment toggle), EOL and encoding conversion, macros, Encode/Decode tools,
 Run… and Run in Console (right-click selected lines), Compare Tabs, Hex View, Summary, Window menu (maximise, move & resize,
 move to display, keep on top, full screen), Preferences (font, size, tabs, dark theme) and drag-and-drop.
-Not in the Linux version yet: plugins and the Markdown preview. Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
+Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
+
+### Linux plugins — folder `plugins/linux/`
+Linux plugins are separate from the Mac ones: they are `.so` libraries written against `inkdot_plugin.h`.
+The four plugins below are already included in the `.deb`, `.rpm` and `.tar.gz` (Plugins menu), so you only need these files to
+update or reinstall one plugin.
+- `MarkdownViewer_linux_1.1.0_x86_64.tar.gz` — Markdown preview (opens an HTML preview in your browser)
+- `EncodeDecode_linux_1.1.0_x86_64.tar.gz` — Base64, URL, HTML entities, hex, ROT13
+- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — document vs clipboard, and editor vs saved file
+- `SamplePlugin_linux_1.1.0_x86_64.tar.gz` — example plugin
+
+Install: `tar xzf <plugin>.tar.gz -C ~/.config/inkdot/plugins/` (Plugins > Open Plugins Folder), then restart Inkdot.
+Write your own: see `linux/inkdot_plugin.h` and `linux/plugins/` in the source repo.
 
 ## About the author
 Inkdot and its bundled plugins are designed and written by Fazal Feroze.

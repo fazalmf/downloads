@@ -3,6 +3,9 @@
 **Fazalpad is a fast, lightweight text and source-code editor for Mac and Linux**.
 Version 1.2.1 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`) · Fazalpad™ name and logo: see `TRADEMARKS.md`
 
+![Fazalpad on macOS](screenshots/fazalpad-mac.png)
+
+
 | Platform | File | Install |
 |---|---|---|
 | **macOS** (Apple silicon, macOS 13+) | `Fazalpad_mac_1.2.1.zip` | Unzip, drag `Fazalpad.app` to Applications |

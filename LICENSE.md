@@ -27,4 +27,6 @@ icons listed below) and the Inkdot plugins.
 | Toolbar and tab icons (Copyright (C) Don HO) | `Resources/NppIcons/`, `linux/icons/toolbar/` | GNU GPL v3 — see `licenses/GPL-3.0.txt`. These icons are **not** MIT; if you redistribute them you must follow the GPL for them. |
 | Scintilla and Lexilla (Copyright 1998-2021 Neil Hodgson and others) | `ThirdParty/scintilla/`, `ThirdParty/lexilla/` | Permissive Scintilla license — see the `License.txt` file in each folder. |
 
+The MIT license does not grant rights to the Inkdot name or logo; see `TRADEMARKS.md`.
+
 To use Inkdot's code under MIT terms only, remove or replace the GPL-licensed icons listed above.

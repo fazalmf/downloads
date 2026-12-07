@@ -1,7 +1,7 @@
 # Inkdot downloads
 
 **Inkdot is a fast, lightweight text and source-code editor for Mac and Linux**.
-Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`)
+Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`) · Inkdot™ name and logo: see `TRADEMARKS.md`
 
 | Platform | File | Install |
 |---|---|---|

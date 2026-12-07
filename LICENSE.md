@@ -1,6 +1,6 @@
 # License
 
-## Inkdot — MIT License
+## Fazalpad — MIT License
 
 Copyright (c) 2026 Fazal Feroze (fazalmf@gmail.com)
 
@@ -17,8 +17,8 @@ WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEM
 COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
 OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-This MIT license covers Inkdot's own source code (the `App/`, `Plugins/`, `PluginAPI/` and `linux/` folders, except the
-icons listed below) and the Inkdot plugins.
+This MIT license covers Fazalpad's own source code (the `App/`, `Plugins/`, `PluginAPI/` and `linux/` folders, except the
+icons listed below) and the Fazalpad plugins.
 
 ## Third-party components (keep their own licenses)
 
@@ -27,6 +27,6 @@ icons listed below) and the Inkdot plugins.
 | Toolbar and tab icons (Copyright (C) Don HO) | `Resources/NppIcons/`, `linux/icons/toolbar/` | GNU GPL v3 — see `licenses/GPL-3.0.txt`. These icons are **not** MIT; if you redistribute them you must follow the GPL for them. |
 | Scintilla and Lexilla (Copyright 1998-2021 Neil Hodgson and others) | `ThirdParty/scintilla/`, `ThirdParty/lexilla/` | Permissive Scintilla license — see the `License.txt` file in each folder. |
 
-The MIT license does not grant rights to the Inkdot name or logo; see `TRADEMARKS.md`.
+The MIT license does not grant rights to the Fazalpad name or logo; see `TRADEMARKS.md`.
 
-To use Inkdot's code under MIT terms only, remove or replace the GPL-licensed icons listed above.
+To use Fazalpad's code under MIT terms only, remove or replace the GPL-licensed icons listed above.

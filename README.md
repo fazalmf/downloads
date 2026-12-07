@@ -1,14 +1,14 @@
 # Inkdot downloads
 
 **Inkdot is a fast, lightweight text and source-code editor for Mac and Linux**.
-Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`) · Inkdot™ name and logo: see `TRADEMARKS.md`
+Version 1.1.1 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: MIT (see `LICENSE.md`) · Inkdot™ name and logo: see `TRADEMARKS.md`
 
 | Platform | File | Install |
 |---|---|---|
-| **macOS** (Apple silicon, macOS 13+) | `Inkdot_mac_1.1.0.zip` | Unzip, drag `Inkdot.app` to Applications |
-| **Linux** — Ubuntu / Debian | `inkdot_1.1.0_amd64.deb` | `sudo apt install ./inkdot_1.1.0_amd64.deb` |
-| **Linux** — Fedora / RHEL / openSUSE | `inkdot-1.1.0-1.x86_64.rpm` | `sudo dnf install ./inkdot-1.1.0-1.x86_64.rpm` |
-| **Linux** — any distro (x86_64) | `inkdot_linux_1.1.0_x86_64.tar.gz` | `tar xzf inkdot_linux_1.1.0_x86_64.tar.gz && ./inkdot/inkdot` (needs GTK3) |
+| **macOS** (Apple silicon, macOS 13+) | `Inkdot_mac_1.1.1.zip` | Unzip, drag `Inkdot.app` to Applications |
+| **Linux** — Ubuntu / Debian | `inkdot_1.1.1_amd64.deb` | `sudo apt install ./inkdot_1.1.1_amd64.deb` |
+| **Linux** — Fedora / RHEL / openSUSE | `inkdot-1.1.1-1.x86_64.rpm` | `sudo dnf install ./inkdot-1.1.1-1.x86_64.rpm` |
+| **Linux** — any distro (x86_64) | `inkdot_linux_1.1.1_x86_64.tar.gz` | `tar xzf inkdot_linux_1.1.1_x86_64.tar.gz && ./inkdot/inkdot` (needs GTK3) |
 
 Mac and Linux are separate builds; Mac files carry `_mac` and Linux files `linux` (or the package type) with the version number. After a Linux package install, run `inkdot` or pick Inkdot from the applications menu.
 
@@ -18,8 +18,8 @@ Tabs, syntax highlighting for 17 languages, light/dark themes, find/replace (inc
 folding, session restore, Document Map, side-by-side Compare, macros, Run in Console (right-click on selected lines),
 line tools (sort, numeric sort, line numbers, wrap text), Hex View, a full Window menu, and native plugins.
 
-**Install:** double-click `Inkdot_mac_1.1.0.zip`, drag `Inkdot.app` into **Applications**, open it.
-Terminal: `ditto -x -k Inkdot_mac_1.1.0.zip /Applications`.
+**Install:** double-click `Inkdot_mac_1.1.1.zip`, drag `Inkdot.app` into **Applications**, open it.
+Terminal: `ditto -x -k Inkdot_mac_1.1.1.zip /Applications`.
 Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple.quarantine /Applications/Inkdot.app`).
 
 ### Mac plugins — folder `plugins/mac/`

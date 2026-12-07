@@ -32,10 +32,13 @@ Unzip into `~/Library/Application Support/Inkdot/Plugins/` (Plugins > Open Plugi
 Plugins are Mac-only; Windows DLL plugins are not compatible.
 
 ## Inkdot for Linux
-A GTK3 build using the same Scintilla/Lexilla engines. A smaller editor than the Mac app:
-tabs, open/save, syntax colouring by file extension, find, go to line, word wrap, zoom, save prompts.
-Not yet in the Linux version: Document Map, Window menu, Run in Console, line tools, plugins.
-Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
+A native GTK3 build using the same Scintilla/Lexilla engines, with the same main features as the Mac app:
+tabs and session restore (unsaved text is kept), 18 languages with syntax colours, find/replace (case, whole word, regex),
+find in files, bookmarks, code folding, Document Map, Folder as Workspace panel, line tools (sort, numeric sort, remove duplicates,
+line numbers, wrap text, trim, case conversion, comment toggle), EOL and encoding conversion, macros, Encode/Decode tools,
+Run… and Run in Console (right-click selected lines), Compare Tabs, Hex View, Summary, Window menu (maximise, move & resize,
+move to display, keep on top, full screen), Preferences (font, size, tabs, dark theme) and drag-and-drop.
+Not in the Linux version yet: plugins and the Markdown preview. Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
 
 ## About the author
 Inkdot and its bundled plugins are designed and written by Fazal Feroze.

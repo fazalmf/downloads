@@ -37,7 +37,7 @@ tabs and session restore (unsaved text is kept), 18 languages with syntax colour
 find in files, bookmarks, code folding, Document Map, Folder as Workspace panel, line tools (sort, numeric sort, remove duplicates,
 line numbers, wrap text, trim, case conversion, comment toggle), EOL and encoding conversion, macros, Encode/Decode tools,
 Run… and Run in Console (right-click selected lines), Compare Tabs, Hex View, Summary, Window menu (maximise, move & resize,
-move to display, keep on top, full screen), Preferences (font, size, tabs, dark theme) and drag-and-drop.
+move to display, keep on top, full screen), a clickable status bar (language, line endings, encoding, go to line, insert/overwrite), Preferences (font, size, tabs, dark theme) and drag-and-drop.
 Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
 
 ### Linux plugins — folder `plugins/linux/`
@@ -46,7 +46,7 @@ The four plugins below are already included in the `.deb`, `.rpm` and `.tar.gz` 
 update or reinstall one plugin.
 - `MarkdownViewer_linux_1.1.0_x86_64.tar.gz` — Markdown preview (opens an HTML preview in your browser)
 - `EncodeDecode_linux_1.1.0_x86_64.tar.gz` — Base64, URL, HTML entities, hex, ROT13
-- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — document vs clipboard, and editor vs saved file
+- `ComparePlugin_linux_1.1.0_x86_64.tar.gz` — compare two files (file 1 and file 2), a document with a file, the clipboard, or the saved copy
 - `SamplePlugin_linux_1.1.0_x86_64.tar.gz` — example plugin
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/inkdot/plugins/` (Plugins > Open Plugins Folder), then restart Inkdot.

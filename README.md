@@ -1,16 +1,16 @@
 # Inkdot downloads
 
-**Inkdot is a fast, lightweight text and source-code editor for Mac and Linux**, in the spirit of Notepad++.
-Version 1.0.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: GPL v3
+**Inkdot is a fast, lightweight text and source-code editor for Mac and Linux**.
+Version 1.1.0 · Author: Fazal Feroze · Source: https://github.com/fazalmf/Inkdot · License: GPL v3
 
 | Platform | File | Install |
 |---|---|---|
-| **macOS** (Apple silicon, macOS 13+) | `Inkdot.app.zip` | Unzip, drag `Inkdot.app` to Applications |
-| **Linux** — Ubuntu / Debian | `inkdot_1.0.0_amd64.deb` | `sudo apt install ./inkdot_1.0.0_amd64.deb` |
-| **Linux** — Fedora / RHEL / openSUSE | `inkdot-1.0.0-1.x86_64.rpm` | `sudo dnf install ./inkdot-1.0.0-1.x86_64.rpm` |
-| **Linux** — any distro (x86_64) | `inkdot-linux-x86_64.tar.gz` | `tar xzf inkdot-linux-x86_64.tar.gz && ./inkdot/inkdot` (needs GTK3) |
+| **macOS** (Apple silicon, macOS 13+) | `Inkdot_mac_1.1.0.zip` | Unzip, drag `Inkdot.app` to Applications |
+| **Linux** — Ubuntu / Debian | `inkdot_1.1.0_amd64.deb` | `sudo apt install ./inkdot_1.1.0_amd64.deb` |
+| **Linux** — Fedora / RHEL / openSUSE | `inkdot-1.1.0-1.x86_64.rpm` | `sudo dnf install ./inkdot-1.1.0-1.x86_64.rpm` |
+| **Linux** — any distro (x86_64) | `inkdot_linux_1.1.0_x86_64.tar.gz` | `tar xzf inkdot_linux_1.1.0_x86_64.tar.gz && ./inkdot/inkdot` (needs GTK3) |
 
-Mac and Linux are separate builds. After a Linux package install, run `inkdot` or pick Inkdot from the applications menu.
+Mac and Linux are separate builds; Mac files carry `_mac` and Linux files `linux` (or the package type) with the version number. After a Linux package install, run `inkdot` or pick Inkdot from the applications menu.
 
 ## Inkdot for Mac
 A native macOS editor (Swift/AppKit, Scintilla 5.6.9, Lexilla 5.5.5), no Wine or Electron.
@@ -18,15 +18,15 @@ Tabs, syntax highlighting for 17 languages, light/dark themes, find/replace (inc
 folding, session restore, Document Map, side-by-side Compare, macros, Run in Console (right-click on selected lines),
 line tools (sort, numeric sort, line numbers, wrap text), Hex View, a full Window menu, and native plugins.
 
-**Install:** double-click `Inkdot.app.zip`, drag `Inkdot.app` into **Applications**, open it.
-Terminal: `ditto -x -k Inkdot.app.zip /Applications`.
+**Install:** double-click `Inkdot_mac_1.1.0.zip`, drag `Inkdot.app` into **Applications**, open it.
+Terminal: `ditto -x -k Inkdot_mac_1.1.0.zip /Applications`.
 Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple.quarantine /Applications/Inkdot.app`).
 
 ### Mac plugins (`plugins/`)
-- `MarkdownViewer.nppplugin.zip` — live Markdown preview, HTML export
-- `EncodeDecode.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13
-- `ComparePlugin.nppplugin.zip` — diff of files, document vs file/clipboard
-- `SamplePlugin.nppplugin.zip` — example plugin
+- `MarkdownViewer_mac_1.1.0.nppplugin.zip` — live Markdown preview, HTML export
+- `EncodeDecode_mac_1.1.0.nppplugin.zip` — Base64, URL, HTML entities, hex, Unicode, ROT13
+- `ComparePlugin_mac_1.1.0.nppplugin.zip` — diff of files, document vs file/clipboard
+- `SamplePlugin_mac_1.1.0.nppplugin.zip` — example plugin
 
 Unzip into `~/Library/Application Support/Inkdot/Plugins/` (Plugins > Open Plugins Folder) and restart Inkdot.
 Plugins are Mac-only; Windows DLL plugins are not compatible.
@@ -39,5 +39,5 @@ Requirements: x86_64 Linux with GTK 3 (`libgtk-3-0` / `gtk3`).
 
 ## About the author
 Inkdot and its bundled plugins are designed and written by Fazal Feroze.
-Inspired by Notepad++ (Don HO, GPL v3), whose icons it reuses; not affiliated with that project.
+Some icons are third-party GPL v3 artwork (see `LICENSE` in the source repo).
 Scintilla and Lexilla are vendored, unmodified, from their upstream projects (see their own licenses).

@@ -48,7 +48,7 @@ Builds are unsigned: on first launch right-click > Open (or `xattr -dr com.apple
 ### Mac plugins — folder `plugins/mac/`
 - [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/MarkdownViewer_mac_1.1.0.nppplugin.zip) — live Markdown preview, HTML export
 - [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/EncodeDecode_mac_1.1.0.nppplugin.zip) — Base64, URL, HTML entities, hex, Unicode, ROT13
-- [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_mac_1.1.0.nppplugin.zip) — side-by-side diff of tabs, files, clipboard, selection or the saved copy; ignore whitespace/case/blank lines, moved-line detection, first/previous/next/last and an overview bar
+- [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_mac_1.1.0.nppplugin.zip) — Notepad++-style menu: Set as First to Compare, Compare, Clear, Diff since last Save, Git/SVN Diff, Ignore Spaces, Detect Moves, Navigation Bar, Previous/Next/First/Last (with shortcuts), Settings; also compare tabs, files, clipboard, selection
 - [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/SamplePlugin_mac_1.1.0.nppplugin.zip) — example plugin
 
 Unzip into `~/Library/Application Support/Fazalpad/Plugins/` (Plugins > Open Plugins Folder) and restart Fazalpad.

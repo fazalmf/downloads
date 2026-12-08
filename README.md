@@ -69,7 +69,7 @@ The four plugins below are already included in the `.deb`, `.rpm` and `.tar.gz` 
 update or reinstall one plugin.
 - [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) — Markdown preview (opens an HTML preview in your browser)
 - [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/EncodeDecode_linux_1.1.0_x86_64.tar.gz) — Base64, URL, HTML entities, hex, ROT13
-- [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_linux_1.1.0_x86_64.tar.gz) — side-by-side compare of two open tabs, two files, a document with a file or the clipboard (same as the Mac plugin), or the saved copy
+- [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/ComparePlugin_linux_1.1.0_x86_64.tar.gz) — the same Notepad++-style menu as the Mac plugin: Set as First to Compare, Compare, Clear, Diff since last Save, Git/SVN Diff, Ignore Spaces, Detect Moves, Navigation Bar, Previous/Next/First/Last (with shortcuts), Settings; also compare tabs, files, clipboard, selection
 - [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.2.1/SamplePlugin_linux_1.1.0_x86_64.tar.gz) — example plugin
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/fazalpad/plugins/` (Plugins > Open Plugins Folder), then restart Fazalpad.

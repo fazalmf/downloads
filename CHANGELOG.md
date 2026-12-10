@@ -1,0 +1,35 @@
+# Changelog
+
+## 1.2.2 — 2026-12-10
+
+### Compare plugin (Mac and Linux)
+- Notepad++-style menu: Set as First to Compare, Compare, Clear Active / Clear All Compares, Diff since last Save, Git Diff, SVN Diff, Ignore Spaces, Detect Moves, Navigation Bar, Previous / Next / First / Last, Settings and About. Shortcuts follow Notepad++ (Ctrl+Alt on Windows is Ctrl+Option on Mac).
+- Moved lines are shown in blue, and a navigation strip on the right marks every difference (click it to jump).
+- Settings: ignore spaces, ignore case, ignore blank lines, detect moves, show differences only, navigation bar. They are remembered between runs.
+- Plugin API: plugins can now declare shortcuts and check-mark items (Mac API extension, Linux plugin API v3).
+
+### Tabs in their own window (Mac and Linux)
+- Drag a tab off the tab strip to open it in a window of its own. The other tabs stay together in the original window.
+- Drag it back onto another window's tab strip to merge it again. Window > Move All Tabs to Main Window (Linux) or Window > Merge All Windows (Mac) brings every tab back.
+- The red window button on such a window closes only that window's tabs; the main window keeps running.
+- Linux: the free window has the same menu bar, toolbar and status bar as the main window.
+- Next/Previous Tab on Mac now cycle within the current window.
+
+### Linux
+- New top-level **Settings** and **Run** menus (Preferences, Run…, Get PHP help, Wikipedia Search), as on Mac.
+- File > Recent Files, drag and drop of files onto the editor, and a side-by-side Compare window (from 1.2.1) are unchanged.
+- Package: icons at 16 to 256 px and a longer MIME list, so Fazalpad appears in "Open With" for more file types.
+
+### macOS
+- Install Plugin from Zip… (Plugins menu) and all bundled plugins (from 1.2.1).
+- Open With and Spotlight now show a single Fazalpad.
+
+### Known limits
+- The Mac app is ad-hoc signed and not notarized: on first launch use Open Anyway (System Settings > Privacy & Security) or `xattr -dr com.apple.quarantine /Applications/Fazalpad.app`.
+- Compare compares a snapshot; it does not re-compare while you edit.
+
+## 1.2.1 — 2026-12-07
+- Renamed to Fazalpad. Trademark notice in About, third-party notices (Scintilla, Lexilla), Linux Recent Files and file drag and drop, Mac plugin install from zip, deep ad-hoc signature fixing the "damaged" message.
+
+## 1.1.1 — 2026-12-07
+- Adds the trademark symbol to the About dialog.

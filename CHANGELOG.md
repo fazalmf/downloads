@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.2.3 — 2026-12-10
+
+### Linux
+- Fixed Fazalpad using 100% of one CPU core while idle on plain-text documents. Idle styling is now only enabled when the language has a lexer.
+
+### Mac
+- No functional changes (version bump to match Linux).
+
 ## 1.2.2 — 2026-12-10
 
 ### Compare plugin (Mac and Linux)

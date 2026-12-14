@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.3 — 2026-12-14
+
+### Mac
+- Tabs can be reordered by dragging them along the tab strip (drag a tab left or right and drop it). Pinned tabs stay first. Dragging a tab down or out of the strip still opens it in its own window.
+
+### Linux
+- No functional changes (version bump to match Mac).
+
 ## 1.3.2 — 2026-12-14
 
 ### Linux

@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.3.2 — 2026-12-14
+
+### Linux
+- Pin button on every tab, with the same icons as the Mac. A pinned tab moves to the front, shows the filled pin and loses its close button; click the pin again (or use Window > Pin / Unpin Tab) to unpin.
+- Scrollbars appear only when the text does not fit: vertical when there are more lines than the window shows, horizontal when a line is wider than the window.
+
+### Mac
+- No functional changes (version bump to match Linux).
+
 ## 1.3.1 — 2026-12-14
 
 - Liquid Glass can now be switched from the Settings menu (Mac and Linux) and from Preferences (Mac and Linux). The Settings menu item shows a check mark while it is on.

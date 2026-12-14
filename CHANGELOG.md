@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.0 — 2026-12-14
+
+### Liquid Glass look (Mac and Linux)
+- Mac: the menu row, toolbar, tab strip, status bar and workspace panel sit on glass (real Liquid Glass on macOS 26 and later, frosted blur on macOS 13-25). Tabs are rounded glass pills and toolbar buttons get a glass hover. Switch it in Preferences > "Liquid Glass look" (on by default).
+- Linux: translucent menu bar, toolbar, tab strip, status bar and popup menus with rounded, light-edged controls; adapts to light and dark GTK themes. Needs a compositor for the see-through window. Switch it in View > Liquid Glass (on by default).
+- The editor area stays opaque for readability.
+
 ## 1.2.3 — 2026-12-10
 
 ### Linux

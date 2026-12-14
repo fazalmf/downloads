@@ -68,6 +68,9 @@ SHA-256 checksums for version 1.3.5:
 
 ```
 3deb83bfb8f4a37594011948febb062e6a6ed8917148d2eaecb25187eb2c81e7  Fazalpad_mac_1.3.5.zip
+e8bced79755ea0924b2af8d11b52e81afab92fd21c8080272299b29b92656966  fazalpad_1.3.5_amd64.deb
+f8b4c7fe4d68c7d91d33af627b6bdee7984fd3171d5f67bf246150e3ab412a60  fazalpad-1.3.5-1.x86_64.rpm
+20d00e4f40bece22b5d3195c6554a02ff989f6414b0415e646086606443f8e82  fazalpad_linux_1.3.5_x86_64.tar.gz
 ```
 
 Check with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux). The Linux packages are built by the public [GitHub Actions workflow](https://github.com/fazalmf/Inkdot/actions/workflows/linux.yml) from the tagged source; the Mac build is produced locally with Xcode.

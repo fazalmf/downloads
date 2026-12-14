@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.1 — 2026-12-14
+
+- Liquid Glass can now be switched from the Settings menu (Mac and Linux) and from Preferences (Mac and Linux). The Settings menu item shows a check mark while it is on.
+
 ## 1.3.0 — 2026-12-14
 
 ### Liquid Glass look (Mac and Linux)

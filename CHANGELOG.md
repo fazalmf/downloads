@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.4 — 2026-12-14
+
+### Mac
+- Fixed the right-click menu sometimes not appearing, mostly in a new blank tab: the editor is now focused first and always shows a Cut / Copy / Paste / Select All menu.
+
+### Linux
+- No functional changes (version bump to match Mac).
+
 ## 1.3.3 — 2026-12-14
 
 ### Mac

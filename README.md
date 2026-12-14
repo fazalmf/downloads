@@ -2,7 +2,7 @@
 
 **A fast, native source-code and text editor for macOS and Linux**, built on the Scintilla 5.6.9 and Lexilla 5.5.5 editing components.
 
-Version **1.3.3** · [Changelog](CHANGELOG.md) · [Source code](https://github.com/fazalmf/Inkdot) · MIT licence ([`LICENSE.md`](LICENSE.md)) · Author: Fazal Feroze
+Version **1.3.4** · [Changelog](CHANGELOG.md) · [Source code](https://github.com/fazalmf/Inkdot) · MIT licence ([`LICENSE.md`](LICENSE.md)) · Author: Fazal Feroze
 
 | macOS (Swift / AppKit) | Linux (C++ / GTK 3) |
 |---|---|
@@ -31,10 +31,10 @@ All assets are attached to the [latest release](https://github.com/fazalmf/downl
 
 | Platform | Package | Size | Install command |
 |---|---|---|---|
-| macOS 13+, Apple silicon (arm64) | [`Fazalpad_mac_1.3.3.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/Fazalpad_mac_1.3.3.zip) | 2.9 MB | Unzip, move `Fazalpad.app` to `/Applications` |
-| Debian / Ubuntu / Zorin (x86_64) | [`fazalpad_1.3.3_amd64.deb`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/fazalpad_1.3.3_amd64.deb) | 2.1 MB | `sudo apt install ./fazalpad_1.3.3_amd64.deb` |
-| Fedora / RHEL / openSUSE (x86_64) | [`fazalpad-1.3.3-1.x86_64.rpm`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/fazalpad-1.3.3-1.x86_64.rpm) | 2.1 MB | `sudo dnf install ./fazalpad-1.3.3-1.x86_64.rpm` |
-| Any Linux distribution (x86_64) | [`fazalpad_linux_1.3.3_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/fazalpad_linux_1.3.3_x86_64.tar.gz) | 2.0 MB | `tar xzf fazalpad_linux_1.3.3_x86_64.tar.gz && ./fazalpad/fazalpad` |
+| macOS 13+, Apple silicon (arm64) | [`Fazalpad_mac_1.3.4.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/Fazalpad_mac_1.3.4.zip) | 2.9 MB | Unzip, move `Fazalpad.app` to `/Applications` |
+| Debian / Ubuntu / Zorin (x86_64) | [`fazalpad_1.3.4_amd64.deb`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/fazalpad_1.3.4_amd64.deb) | 2.1 MB | `sudo apt install ./fazalpad_1.3.4_amd64.deb` |
+| Fedora / RHEL / openSUSE (x86_64) | [`fazalpad-1.3.4-1.x86_64.rpm`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/fazalpad-1.3.4-1.x86_64.rpm) | 2.1 MB | `sudo dnf install ./fazalpad-1.3.4-1.x86_64.rpm` |
+| Any Linux distribution (x86_64) | [`fazalpad_linux_1.3.4_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/fazalpad_linux_1.3.4_x86_64.tar.gz) | 2.0 MB | `tar xzf fazalpad_linux_1.3.4_x86_64.tar.gz && ./fazalpad/fazalpad` |
 
 ## System requirements
 
@@ -49,7 +49,7 @@ All assets are attached to the [latest release](https://github.com/fazalmf/downl
 
 ### macOS
 
-1. Download `Fazalpad_mac_1.3.3.zip`, unzip it and move `Fazalpad.app` to `/Applications`. From a terminal: `ditto -x -k Fazalpad_mac_1.3.3.zip /Applications`.
+1. Download `Fazalpad_mac_1.3.4.zip`, unzip it and move `Fazalpad.app` to `/Applications`. From a terminal: `ditto -x -k Fazalpad_mac_1.3.4.zip /Applications`.
 2. The app is **ad-hoc signed and not notarised** (no paid Apple Developer account), so Gatekeeper may report that it is damaged or from an unidentified developer. Clear the download quarantine flag once:
 
    ```sh
@@ -64,13 +64,13 @@ After installing a `.deb` or `.rpm`, start Fazalpad from the applications menu o
 
 ## Verifying a download
 
-SHA-256 checksums for version 1.3.3:
+SHA-256 checksums for version 1.3.4:
 
 ```
-58596abf96012fc7f89abb175ed27e1f37b16876556a568d1e534d9ae80ad199  Fazalpad_mac_1.3.3.zip
-edd48a563d5c7f860802f5dafb000fef7f298665be3fd559d0652b0c448e8e85  fazalpad_1.3.3_amd64.deb
-31ab86c558c44bd81ff146b2b03692f6d46ccb2d5ab1ed377a1d2136f152b319  fazalpad-1.3.3-1.x86_64.rpm
-af5e8fbd9eb77e70288e50c0a54cd6b8cd8b04ddc870e63dd2c424e8870e21c7  fazalpad_linux_1.3.3_x86_64.tar.gz
+e923ced5b6a3ceab9f7378c083c5d183466f0a2f267f14769ce278098cb7dc68  Fazalpad_mac_1.3.4.zip
+3d41b90f597df47285c1c5372ae3426b9f202cdabfa2ec58c90af7dfe3d812ce  fazalpad_1.3.4_amd64.deb
+80ab57f768c156c93db80a642bda9b7cda16b84c97a1e556672f08ffb5b8f7f1  fazalpad-1.3.4-1.x86_64.rpm
+496f4b3d3e82b829166e6c9c049382bc774e1195395c54f32dcbb83d2e621fbb  fazalpad_linux_1.3.4_x86_64.tar.gz
 ```
 
 Check with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux). The Linux packages are built by the public [GitHub Actions workflow](https://github.com/fazalmf/Inkdot/actions/workflows/linux.yml) from the tagged source; the Mac build is produced locally with Xcode.
@@ -108,10 +108,10 @@ Native `.nppplugin` bundles implementing the `NPPlugin` protocol ([`PluginAPI/Fa
 
 | Plugin | Description |
 |---|---|
-| [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/MarkdownViewer_mac_1.1.0.nppplugin.zip) | Live Markdown preview, HTML export |
-| [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/EncodeDecode_mac_1.1.0.nppplugin.zip) | Base64, URL, HTML entities, hex, Unicode, ROT13 |
-| [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/ComparePlugin_mac_1.1.0.nppplugin.zip) | Side-by-side diff with a Notepad++-style menu: compare, clear, diff since last save, Git/SVN diff, ignore spaces, detect moves, navigation bar |
-| [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/SamplePlugin_mac_1.1.0.nppplugin.zip) | Minimal example plugin |
+| [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/MarkdownViewer_mac_1.1.0.nppplugin.zip) | Live Markdown preview, HTML export |
+| [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/EncodeDecode_mac_1.1.0.nppplugin.zip) | Base64, URL, HTML entities, hex, Unicode, ROT13 |
+| [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/ComparePlugin_mac_1.1.0.nppplugin.zip) | Side-by-side diff with a Notepad++-style menu: compare, clear, diff since last save, Git/SVN diff, ignore spaces, detect moves, navigation bar |
+| [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/SamplePlugin_mac_1.1.0.nppplugin.zip) | Minimal example plugin |
 
 Install with **Plugins > Install Plugin from Zip…**, or unzip into `~/Library/Application Support/Fazalpad/Plugins/` (Plugins > Open Plugins Folder), then restart Fazalpad. Mac plugins work only in the Mac app.
 
@@ -121,10 +121,10 @@ Shared libraries (`.so`) written against the C API in [`linux/fazalpad_plugin.h`
 
 | Plugin | Description |
 |---|---|
-| [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) | Markdown preview (HTML opened in the browser) |
-| [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/EncodeDecode_linux_1.1.0_x86_64.tar.gz) | Base64, URL, HTML entities, hex, ROT13 |
-| [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/ComparePlugin_linux_1.1.0_x86_64.tar.gz) | The same compare menu as the Mac plugin |
-| [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.3/SamplePlugin_linux_1.1.0_x86_64.tar.gz) | Minimal example plugin |
+| [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) | Markdown preview (HTML opened in the browser) |
+| [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/EncodeDecode_linux_1.1.0_x86_64.tar.gz) | Base64, URL, HTML entities, hex, ROT13 |
+| [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/ComparePlugin_linux_1.1.0_x86_64.tar.gz) | The same compare menu as the Mac plugin |
+| [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.4/SamplePlugin_linux_1.1.0_x86_64.tar.gz) | Minimal example plugin |
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/fazalpad/plugins/` (Plugins > Open Plugins Folder), then restart.
 

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.5 — 2026-12-14
+
+### Mac
+- The editor's right-click menu now enables Cut and Copy only when text is selected, Paste only when the clipboard has content, and Select All only when the document has text.
+
+### Linux
+- No functional changes (version bump to match Mac).
+
 ## 1.3.4 — 2026-12-14
 
 ### Mac

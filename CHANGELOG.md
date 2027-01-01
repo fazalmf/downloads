@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.3.6 — 2027-01-01
+
+### Mac and Linux
+- Fixed files containing NUL bytes losing everything after the first one, including in unsaved tabs restored after a restart.
+- Code folding now works (it was silently switched off).
+- Changing the language restyles the whole file without colouring it all at once.
+
+### Mac
+- Fixed the damaged icon shown in Finder's "Open With" menu.
+- Much faster start-up and tab switching with many tabs open, and no background CPU use while idle.
+- A language chosen by hand is no longer reset when the file is saved.
+- Fixed a possible crash when copying several selections into Find.
+
+### Linux
+- Saving replaces the file safely and reports failures instead of marking the tab as saved.
+- Opening folders, printing and the console no longer break on file names containing quotes.
+
 ## 1.3.5 — 2026-12-14
 
 ### Mac

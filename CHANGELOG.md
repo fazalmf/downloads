@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.7 — 2027-01-01
+
+### Mac and Linux
+- New Liquid Glass design: each group of tools floats in its own rounded capsule, tabs are pill shaped, and the toolbar uses modern line icons. Turn off Liquid Glass to get the classic icons back.
+
+### Mac
+- The title bar blends into the menu row and toolbar.
+
+### Linux
+- On a narrow window the toolbar scrolls sideways instead of forcing the window wider.
+
 ## 1.3.6 — 2027-01-01
 
 ### Mac and Linux

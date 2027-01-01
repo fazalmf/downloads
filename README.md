@@ -2,7 +2,7 @@
 
 **A fast, native source-code and text editor for macOS and Linux**, built on the Scintilla 5.6.9 and Lexilla 5.5.5 editing components.
 
-Version **1.3.7** · [Changelog](CHANGELOG.md) · [Source code](https://github.com/fazalmf/Inkdot) · MIT licence ([`LICENSE.md`](LICENSE.md)) · Author: Fazal Feroze
+Version **1.3.8** · [Changelog](CHANGELOG.md) · [Source code](https://github.com/fazalmf/Inkdot) · MIT licence ([`LICENSE.md`](LICENSE.md)) · Author: Fazal Feroze
 
 | macOS (Swift / AppKit) | Linux (C++ / GTK 3) |
 |---|---|
@@ -31,10 +31,10 @@ All assets are attached to the [latest release](https://github.com/fazalmf/downl
 
 | Platform | Package | Size | Install command |
 |---|---|---|---|
-| macOS 13+, Apple silicon (arm64) | [`Fazalpad_mac_1.3.7.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/Fazalpad_mac_1.3.7.zip) | 3.0 MB | Unzip, move `Fazalpad.app` to `/Applications` |
-| Debian / Ubuntu / Zorin (x86_64) | [`fazalpad_1.3.7_amd64.deb`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/fazalpad_1.3.7_amd64.deb) | 2.2 MB | `sudo apt install ./fazalpad_1.3.7_amd64.deb` |
-| Fedora / RHEL / openSUSE (x86_64) | [`fazalpad-1.3.7-1.x86_64.rpm`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/fazalpad-1.3.7-1.x86_64.rpm) | 2.2 MB | `sudo dnf install ./fazalpad-1.3.7-1.x86_64.rpm` |
-| Any Linux distribution (x86_64) | [`fazalpad_linux_1.3.7_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/fazalpad_linux_1.3.7_x86_64.tar.gz) | 2.1 MB | `tar xzf fazalpad_linux_1.3.7_x86_64.tar.gz && ./fazalpad/fazalpad` |
+| macOS 13+, Apple silicon (arm64) | [`Fazalpad_mac_1.3.8.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/Fazalpad_mac_1.3.8.zip) | 3.0 MB | Unzip, move `Fazalpad.app` to `/Applications` |
+| Debian / Ubuntu / Zorin (x86_64) | [`fazalpad_1.3.8_amd64.deb`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/fazalpad_1.3.8_amd64.deb) | 2.2 MB | `sudo apt install ./fazalpad_1.3.8_amd64.deb` |
+| Fedora / RHEL / openSUSE (x86_64) | [`fazalpad-1.3.8-1.x86_64.rpm`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/fazalpad-1.3.8-1.x86_64.rpm) | 2.2 MB | `sudo dnf install ./fazalpad-1.3.8-1.x86_64.rpm` |
+| Any Linux distribution (x86_64) | [`fazalpad_linux_1.3.8_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/fazalpad_linux_1.3.8_x86_64.tar.gz) | 2.1 MB | `tar xzf fazalpad_linux_1.3.8_x86_64.tar.gz && ./fazalpad/fazalpad` |
 
 ## System requirements
 
@@ -43,13 +43,13 @@ All assets are attached to the [latest release](https://github.com/fazalmf/downl
 | Architecture | Apple silicon (arm64) | x86_64 |
 | Operating system | macOS 13 Ventura or later | Any current distribution with GTK 3 (packages are built on Ubuntu 22.04) |
 | Runtime dependency | None (system frameworks only) | `libgtk-3-0` (`gtk3` on Fedora) |
-| Liquid Glass look | Native Liquid Glass on macOS 26+; frosted blur on macOS 13 – 25 | Translucent chrome; needs a compositing window manager |
+| Liquid Glass look | Native Liquid Glass on macOS 26+; frosted blur on macOS 13 – 25 | Glass-style tool bar and tabs |
 
 ## Installation
 
 ### macOS
 
-1. Download `Fazalpad_mac_1.3.7.zip`, unzip it and move `Fazalpad.app` to `/Applications`. From a terminal: `ditto -x -k Fazalpad_mac_1.3.7.zip /Applications`.
+1. Download `Fazalpad_mac_1.3.8.zip`, unzip it and move `Fazalpad.app` to `/Applications`. From a terminal: `ditto -x -k Fazalpad_mac_1.3.8.zip /Applications`.
 2. The app is **ad-hoc signed and not notarised** (no paid Apple Developer account), so Gatekeeper may report that it is damaged or from an unidentified developer. Clear the download quarantine flag once:
 
    ```sh
@@ -64,13 +64,13 @@ After installing a `.deb` or `.rpm`, start Fazalpad from the applications menu o
 
 ## Verifying a download
 
-SHA-256 checksums for version 1.3.7:
+SHA-256 checksums for version 1.3.8:
 
 ```
-1cd5d9939924773df37be5051e0c93717b9f52dabdd7899a6265de77fae320c8  Fazalpad_mac_1.3.7.zip
-9b1bc6aeaf1de004ecbd22e526693d614cd2b29a300ab63216fcb3574586de97  fazalpad_1.3.7_amd64.deb
-2ad80a94145b4af183d9826c51b4f27eb6d5092d665b34f00dd524db54d54ea4  fazalpad-1.3.7-1.x86_64.rpm
-6a59a2b3663046a765fbb1a95ff13324366511c8135b706cab5a90831aa198e7  fazalpad_linux_1.3.7_x86_64.tar.gz
+c4750349506ca86d3948b461ca824c09d5b5d10b4ece6d791ab9bc8428f356f5  Fazalpad_mac_1.3.8.zip
+05f6f5762359afad602fbe5a5c79d25d3ef1ac972f29e51d385e7a550b3921a2  fazalpad_1.3.8_amd64.deb
+dec1863fb7fce6ebf7046d76713d9a26b16a62c982a8f573b15ee775862c503d  fazalpad-1.3.8-1.x86_64.rpm
+28c5150857ce74a0cd6f92fcb8a8edb241ae41857fb9e41d66b49c43065b91f0  fazalpad_linux_1.3.8_x86_64.tar.gz
 ```
 
 Check with `shasum -a 256 <file>` (macOS) or `sha256sum <file>` (Linux). The Linux packages are built by the public [GitHub Actions workflow](https://github.com/fazalmf/Inkdot/actions/workflows/linux.yml) from the tagged source; the Mac build is produced locally with Xcode.
@@ -96,7 +96,7 @@ The two applications share the same editing engine and feature set. Differences 
 - Side-by-side Compare of tabs, files, clipboard and selection (via the Compare plugin)
 
 **Appearance**
-- *Liquid Glass look* (Settings menu and Preferences): floating glass capsules for the toolbar, pill-shaped tabs, line icons and translucent bars. The editor surface stays opaque.
+- *Liquid Glass look* (Settings menu and Preferences): one glass bar holding the tools and glossy glass tabs under it; the window stays solid. The editor surface stays opaque.
 
 ## Plugins
 
@@ -108,10 +108,10 @@ Native `.nppplugin` bundles implementing the `NPPlugin` protocol ([`PluginAPI/Fa
 
 | Plugin | Description |
 |---|---|
-| [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/MarkdownViewer_mac_1.1.0.nppplugin.zip) | Live Markdown preview, HTML export |
-| [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/EncodeDecode_mac_1.1.0.nppplugin.zip) | Base64, URL, HTML entities, hex, Unicode, ROT13 |
-| [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/ComparePlugin_mac_1.1.0.nppplugin.zip) | Side-by-side diff with a Notepad++-style menu: compare, clear, diff since last save, Git/SVN diff, ignore spaces, detect moves, navigation bar |
-| [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/SamplePlugin_mac_1.1.0.nppplugin.zip) | Minimal example plugin |
+| [`MarkdownViewer_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/MarkdownViewer_mac_1.1.0.nppplugin.zip) | Live Markdown preview, HTML export |
+| [`EncodeDecode_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/EncodeDecode_mac_1.1.0.nppplugin.zip) | Base64, URL, HTML entities, hex, Unicode, ROT13 |
+| [`ComparePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/ComparePlugin_mac_1.1.0.nppplugin.zip) | Side-by-side diff with a Notepad++-style menu: compare, clear, diff since last save, Git/SVN diff, ignore spaces, detect moves, navigation bar |
+| [`SamplePlugin_mac_1.1.0.nppplugin.zip`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/SamplePlugin_mac_1.1.0.nppplugin.zip) | Minimal example plugin |
 
 Install with **Plugins > Install Plugin from Zip…**, or unzip into `~/Library/Application Support/Fazalpad/Plugins/` (Plugins > Open Plugins Folder), then restart Fazalpad. Mac plugins work only in the Mac app.
 
@@ -121,10 +121,10 @@ Shared libraries (`.so`) written against the C API in [`linux/fazalpad_plugin.h`
 
 | Plugin | Description |
 |---|---|
-| [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) | Markdown preview (HTML opened in the browser) |
-| [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/EncodeDecode_linux_1.1.0_x86_64.tar.gz) | Base64, URL, HTML entities, hex, ROT13 |
-| [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/ComparePlugin_linux_1.1.0_x86_64.tar.gz) | The same compare menu as the Mac plugin |
-| [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.7/SamplePlugin_linux_1.1.0_x86_64.tar.gz) | Minimal example plugin |
+| [`MarkdownViewer_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/MarkdownViewer_linux_1.1.0_x86_64.tar.gz) | Markdown preview (HTML opened in the browser) |
+| [`EncodeDecode_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/EncodeDecode_linux_1.1.0_x86_64.tar.gz) | Base64, URL, HTML entities, hex, ROT13 |
+| [`ComparePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/ComparePlugin_linux_1.1.0_x86_64.tar.gz) | The same compare menu as the Mac plugin |
+| [`SamplePlugin_linux_1.1.0_x86_64.tar.gz`](https://github.com/fazalmf/downloads/releases/download/v1.3.8/SamplePlugin_linux_1.1.0_x86_64.tar.gz) | Minimal example plugin |
 
 Install: `tar xzf <plugin>.tar.gz -C ~/.config/fazalpad/plugins/` (Plugins > Open Plugins Folder), then restart.
 

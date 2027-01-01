@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3.8 — 2027-01-01
+
+### Mac and Linux
+- All tools now sit in one glass bar, with the original toolbar icons.
+- Glossy glass tabs under the bar.
+- Removed the see-through areas: the window, menu row and status bar are solid.
+
 ## 1.3.7 — 2027-01-01
 
 ### Mac and Linux
